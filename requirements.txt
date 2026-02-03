@@ -1,2 +1,2 @@
-Django==5.2.9
+Django==5.2.11
 django-unfold==0.75.0
